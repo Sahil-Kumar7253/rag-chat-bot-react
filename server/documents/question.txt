@@ -1,0 +1,6 @@
+a) Show how machine learning differs from traditional programming. Elaborate with suitable diagram
+b) Explain K-fold Cross Validation technique with suitable example.
+c) What is Dataset? Differentiate between Training dataset and Testing dataset.
+d) Compare Supervised, Unsupervised and Semi-supervised Learning with examples
+e) What is the need of dimensionality reduction? Explain subset selection method.
+f) What is feature? Explain types of feature selection technique.
